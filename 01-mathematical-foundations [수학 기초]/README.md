@@ -6,18 +6,18 @@ Start with sections 1-4. They give you the tools to read proofs and analyze algo
 
 - [ ] [Propositions, Boolean operators and truth tables](Logic%20%5B논리학%5D/01-propositions-boolean-operators-and-truth-tables.md)
 - [ ] Implication, equivalence and contraposition
-- [ ] Predicates, universal and existential quantifiers
-- [ ] Negation and De Morgan's laws
+- [ ] [Predicates, universal and existential quantifiers](Logic%20%5B논리학%5D/03-predicates-universal-and-existential-quantifiers.md)
+- [ ] [Negation and De Morgan's laws](Logic%20%5B논리학%5D/04-negation-and-de-morgans-laws.md)
 
 **Try it:** Negate "Every student solved at least one problem." Then describe a situation in which the negation is true.
 
 ## 2. Sets, relations and functions
 
-- [ ] Subsets, unions, intersections and complements
-- [ ] Power sets and Cartesian products
-- [ ] Equivalence relations and partial orders
-- [ ] Injective, surjective and bijective functions
-- [ ] Function composition and inverses
+- [ ] [Subsets, unions, intersections and complements](Sets-Relations-and-Functions/01-subsets-unions-intersections-and-complements.md)
+- [ ] [Power sets and Cartesian products](Sets-Relations-and-Functions/02-power-sets-and-cartesian-products.md)
+- [ ] [Equivalence relations and partial orders](Sets-Relations-and-Functions/03-equivalence-relations-and-partial-orders.md)
+- [ ] [Injective, surjective and bijective functions](Sets-Relations-and-Functions/04-injective-surjective-and-bijective-functions.md)
+- [ ] [Function composition and inverses](Sets-Relations-and-Functions/05-function-composition-and-inverses.md)
 
 ## 3. Proof techniques
 
